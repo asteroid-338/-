@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>AI News Tagger</title>
+    <style>
+        .news-item { border-bottom: 1px solid #ccc; padding: 10px; }
+        .tag { background: #e0f7fa; color: #00796b; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-left: 10px; }
+        #loading { display: none; color: blue; }
+    </style>
+</head>
+<body>
+    <h1>最新ニュース</h1>
+    <select id="category-select" onchange="fetchNews()">
+        <option value="">カテゴリを選択してください</option>
+        <option value="tech">テクノロジー</option>
+        <option value="business">ビジネス</option>
+        <option value="science">科学</option>
+    </select>
+
+    <div id="loading">Geminiがタグを生成中...（時間がかかる場合があります）</div>
+    <div id="news-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
